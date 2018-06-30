@@ -1,4 +1,4 @@
-**Ubiz directory**
+**Ubiz Directory**
 https://drive.google.com/drive/folders/1IoaewUImLRCNevKu6re8yX2xzFSgKTD5
 
 **Database Design**
